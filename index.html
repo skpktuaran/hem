@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>Dashboard HEM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow"><meta name="description" content="Pintu masuk Dashboard Pengurusan HEM, SKPK Tuaran">
+<meta name="apple-mobile-web-app-title" content="Dashboard HEM"><meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" sizes="180x180" href="ikon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="ikon-192.png"><link rel="manifest" href="manifest.webmanifest">
+<script>
+/* PAUTAN DASHBOARD HEM. Jika pautan aplikasi bertukar, tukar di sini sahaja */
+var PAUTAN = 'https://script.google.com/macros/s/AKfycbzQ0XpIp8HwYiHG0NgEvvnaEhjAGtY4CyoRPqEvq5Up2VtJJ4t2lwoTRwBdbFBx3PPi/exec';
+/* dibuka melalui ikon skrin utama: terus ke aplikasi */
+if (/[?&]buka=1/.test(location.search) && /^https:\/\//.test(PAUTAN)) location.replace(PAUTAN);
+</script>
+<style>
+:root{color-scheme:light dark;--a:light-dark(#800000,#ff8a80);--oa:light-dark(#fff,#2b0000);--k:light-dark(#fff,#1c1c1e);--m:light-dark(#5c5c61,#a9a9b0);--g:light-dark(#d9d9de,#3a3a3d)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;gap:20px;padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom));background:radial-gradient(60vw 50vh at 100% 0%,light-dark(#80000022,#ff8a8022),transparent 70%),light-dark(#f2f2f7,#000);color:light-dark(#000,#fff);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{width:min(420px,100%);padding:32px 26px 26px;border-radius:26px;background:var(--k);box-shadow:0 10px 30px light-dark(#14142822,#0008);text-align:center}
+.lg{display:block;width:116px;height:116px;margin:0 auto 18px;border-radius:26px;box-shadow:0 4px 16px light-dark(#14142826,#0009),0 0 0 .5px var(--g)}
+h1{margin:0;font-size:26px;letter-spacing:-.02em;line-height:1.2;text-wrap:balance}h1+p{margin:6px 0 0;color:var(--m);font-size:15px}
+.b{display:grid;place-items:center;width:100%;min-height:52px;margin-top:24px;padding:8px 18px;border:0;border-radius:26px;background:var(--a);color:var(--oa);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.b2{margin-top:10px;background:light-dark(#ececf0,#2c2c2e);color:var(--a)}
+:focus-visible{outline:3px solid light-dark(#80000066,#ff8a8088);outline-offset:2px}
+#c{margin-top:22px;padding-top:20px;border-top:.5px solid var(--g);text-align:left}#c h2{margin:0 0 12px;font-size:19px;letter-spacing:-.01em}
+.t{display:grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:13px;background:light-dark(#e9e9ed,#2c2c2e)}.t button{min-height:44px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;font-weight:500;cursor:pointer}.t [aria-pressed=true]{background:light-dark(#fff,#636366);box-shadow:0 1px 4px #0002;font-weight:600}
+ol{margin:16px 0 0;padding:0;list-style:none;counter-reset:n}li{position:relative;counter-increment:n;padding:0 0 14px 42px;min-height:42px}li:before{content:counter(n);position:absolute;left:0;top:-1px;width:28px;height:28px;display:grid;place-items:center;border-radius:9px;background:light-dark(#8000001a,#ff8a8026);color:var(--a);font-weight:600;font-size:15px}
+li svg{width:20px;height:20px;vertical-align:-4px;fill:none;stroke:var(--a);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}li small{display:block;color:var(--m);font-size:14px}
+#r{margin:14px 0 0;color:light-dark(#b3140a,#ff8a80);font-size:15px}footer{color:var(--m);font-size:13px;text-align:center}
+</style></head>
+<body><main>
+<img class="lg" src="ikon-180.png" width="116" height="116" alt="Logo SK Pendidikan Khas Tuaran">
+<h1>Dashboard Pengurusan HEM</h1><p>SK Pendidikan Khas Tuaran, Sabah</p>
+<a class="b" id="b" href="#">Buka Dashboard HEM</a>
+<button class="b b2" id="t" type="button" aria-expanded="false" aria-controls="c">Tambah Ke Skrin Utama</button>
+<p id="r" role="alert" hidden></p>
+<section id="c" hidden><h2>Tambah Ke Skrin Utama</h2>
+<div class="t" role="group" aria-label="Jenis telefon"><button type="button" data-j="i">iPhone</button><button type="button" data-j="a">Android</button></div>
+<ol id="i"><li>Buka laman ini dalam <b>Safari</b>.</li><li>Tekan butang Kongsi <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg><small>Jika tidak kelihatan, tekan butang tiga titik dahulu.</small></li><li>Pilih <b>Tambah ke Skrin Utama</b><small>Dalam bahasa Inggeris: Add to Home Screen</small></li><li>Tekan <b>Tambah</b>. Siap.</li></ol>
+<ol id="a" hidden><li>Buka laman ini dalam <b>Chrome</b>.</li><li>Tekan butang tiga titik di penjuru atas.</li><li>Pilih <b>Tambah pada Skrin Utama</b><small>Dalam bahasa Inggeris: Add to Home screen</small></li><li>Tekan <b>Tambah</b>. Siap.</li></ol>
+</section></main><footer>Untuk Kegunaan Dalaman Guru &amp; AKP SKPK Tuaran Sahaja</footer>
+<script>
+(function(){var $=function(x){return document.getElementById(x)},ada=/^https:\/\//.test(PAUTAN);
+if(ada)$('b').href=PAUTAN;else $('b').onclick=function(e){e.preventDefault();$('r').hidden=false;$('r').textContent='Contoh sahaja. Pautan aplikasi belum diisi.'};
+function pilih(j){['i','a'].forEach(function(k){$(k).hidden=k!==j;document.querySelector('[data-j='+k+']').setAttribute('aria-pressed',k===j)})}
+document.querySelectorAll('[data-j]').forEach(function(x){x.onclick=function(){pilih(x.dataset.j)}});pilih(/Android/i.test(navigator.userAgent)?'a':'i');
+/* alamat ditukar supaya ikon yang disimpan membuka aplikasi terus */
+$('t').onclick=function(){var b=$('c').hidden;$('c').hidden=!b;$('t').setAttribute('aria-expanded',b);if(ada)try{history.replaceState(null,'',location.pathname+(b?'?buka=1':''))}catch(e){}if(b)$('c').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'})}})();
+</script></body></html>
